@@ -9,7 +9,7 @@
 **POST /persons**  
 Create new person
 
-*Parameters:
+* Parameters:
  * Person person
 * Sample input
 
