@@ -34,7 +34,7 @@ Create new person
 **PUT /persons/{personId}**  
 Update person
 
-*Parameters:
+* Parameters:
  * Person person
  * int personId
 * Sample input
@@ -61,7 +61,7 @@ Update person
 **POST /persons/{personId}/{measureType}**  
 Create new measure
 
-* Paramers:
+* Parameters:
  * Measure measure
  * int personId
  * String measureType
